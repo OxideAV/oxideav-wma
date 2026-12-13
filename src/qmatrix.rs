@@ -30,7 +30,7 @@
 //! three whose *operation* is fully specified by the patent text and
 //! whose *code-word tables* are not required. The first step is a
 //! uniform scalar quantization (parametric, not WMA-specific), and
-//! the third step requires Huffman tables the trace marks **[GAP]**.
+//! the third step requires Huffman tables the trace marks **\[GAP\]**.
 //!
 //! This module exposes the differential transform as a pair of
 //! invertible helpers:
@@ -52,11 +52,11 @@
 //! * **Step 3 (Huffman coding of deltas).** The wiki notes a "scale
 //!   Huffman table (121 entries)" and a "gain Huffman table (37
 //!   entries)" for these deltas but the **table contents themselves
-//!   are [GAP]** per §4 of the trace. No codewords are implemented
+//!   are \[GAP\]** per §4 of the trace. No codewords are implemented
 //!   here.
 //! * **The bitstream framing.** Where in the per-frame bitstream the
 //!   matrix-delta block sits, and how its length is signalled, is
-//!   **[GAP]** at the byte/bit level.
+//!   **\[GAP\]** at the byte/bit level.
 //! * **The "set equal to next needed" encoder policy.** The patent
 //!   discloses this as an encoder-side efficiency hint that makes the
 //!   differential coder emit a zero delta. The hint is implemented in

@@ -25,7 +25,7 @@
 //!
 //! The Huffman algorithm itself (weight-ordered merging producing an
 //! optimal prefix code) and the canonical-code arrangement are
-//! general public CS/DSP material — the trace's **[DSP]** framing
+//! general public CS/DSP material — the trace's **\[DSP\]** framing
 //! tier. This module implements that machinery so the §6/§4 stages
 //! have a working coder to run on.
 //!

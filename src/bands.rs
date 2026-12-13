@@ -62,7 +62,7 @@
 //!   construction would extend this module with a fill helper.
 //! * **The decision rule.** "Noise coding default = 1" and "depends on
 //!   channels and sample rate" appear in the wiki snapshot
-//!   ([WIKI] orientation) but are encoder analysis, not bitstream
+//!   (\[WIKI\] orientation) but are encoder analysis, not bitstream
 //!   syntax. The plan accepts whatever the upstream reader decoded.
 
 /// Per-band coding policy for one WMA Standard quantization band.
@@ -91,7 +91,7 @@ pub enum BandPolicy {
         /// Patent-named "appropriate energy" carried for the band.
         energy: f64,
     },
-    /// The band's coefficients have been "completely eliminate[d]"
+    /// The band's coefficients have been "completely `eliminate[d]`"
     /// (US7,383,180); the decoder substitutes zero for every
     /// coefficient in the band. Used for the high-frequency
     /// band-truncation cutoff.

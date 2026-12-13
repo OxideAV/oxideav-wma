@@ -8,7 +8,7 @@
 //! literals, matrix-delta codes — and §8 draws the MUX/DEMUX that
 //! packs and unpacks them. Reading and writing prefix codes requires a
 //! bit-granular cursor over a byte buffer; that machinery is
-//! format-neutral **[DSP]**-tier plumbing (no WMA-specific fact lives
+//! format-neutral **\[DSP\]**-tier plumbing (no WMA-specific fact lives
 //! in it), and this module provides it so the entropy stages have a
 //! carrier to run on.
 //!

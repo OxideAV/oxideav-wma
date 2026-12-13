@@ -6,7 +6,7 @@
 //! patent-disclosed transform stage. The load-bearing citations:
 //!
 //! > The frequency transform is a **Modulated Lapped Transform (MLT)**
-//! > — "a time-varying Modulated Lapped Transform [MLT]" that "operates
+//! > — "a time-varying Modulated Lapped Transform \[MLT\]" that "operates
 //! > like a DCT modulated by the sine window function(s)."
 //! >   — [PATENT US7,383,180 — frequency transformer 530, FIG.5]
 //! >   — [PATENT US7,930,171 — WMA7 applies an MLT to variable-size
@@ -40,7 +40,7 @@
 //! 2. **The basis is the windowed DCT-IV of the oddly-stacked TDAC
 //!    filter bank** (US6,029,126 / US6,240,380 FIG.7). The sample
 //!    values follow the general public DSP definition of that filter
-//!    bank — the trace doc's **[DSP]** framing tier, used here exactly
+//!    bank — the trace doc's **\[DSP\]** framing tier, used here exactly
 //!    as Round 13 used it for the sine window (to realise the
 //!    patent-named transform, not as a WMA-specific fact):
 //!
@@ -87,7 +87,7 @@
 //!
 //! [`Mlt::forward`] and [`Mlt::inverse`] run an `O(M log M)` **FFT
 //! factorization** of the same basis — general public DSP algebra
-//! (the trace's **[DSP]** tier), derived directly from
+//! (the trace's **\[DSP\]** tier), derived directly from
 //! `cos θ = Re e^{-iθ}` with no WMA-specific fact involved:
 //!
 //! ```text
@@ -113,7 +113,7 @@
 //!   `hs(n)` pair (and the MLBT / NMLBT `[GAP]`s).
 //! * **Block-size-transition frames.** Adjacent blocks of different
 //!   patent-disclosed sizes (§2) need transition handling whose shape
-//!   is **[GAP]** at the patent level; an [`Mlt`] instance is one
+//!   is **\[GAP\]** at the patent level; an [`Mlt`] instance is one
 //!   uniform [`BlockSize`].
 
 use crate::block::BlockSize;

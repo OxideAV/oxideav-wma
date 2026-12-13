@@ -27,7 +27,7 @@
 //!   conversions.
 //! * `docs/audio/wma/tables/wma-lsp-*.csv` — the codebook and the two
 //!   twiddle tables ([`crate::lsp_tables`]); the root LUTs are
-//!   regenerated from the staged builder arithmetic ([`RootLuts`]).
+//!   regenerated from the staged builder arithmetic ([`RootLuts`](crate::lsp_envelope::RootLuts)).
 //!
 //! ## Floating-point discipline
 //!

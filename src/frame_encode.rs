@@ -12,7 +12,7 @@
 //! >   — [PATENT US7,383,180 — partitioner/tile configurer module 520]
 //!
 //! and the wiki snapshot's nesting orientation: *blocks → frames (one
-//! or more blocks) → superframes* **[WIKI]**.
+//! or more blocks) → superframes* **\[WIKI\]**.
 //!
 //! ## Scope of this module
 //!

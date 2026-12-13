@@ -12,7 +12,7 @@
 //!
 //! The trace adds: "This is an encoder analysis detail; it determines
 //! the matrix values but is not itself transmitted beyond the matrix."
-//! **[DSP]** — so nothing in this module touches the bitstream; its
+//! **\[DSP\]** — so nothing in this module touches the bitstream; its
 //! output feeds the §4 weighting matrix that
 //! [`crate::matrix_coding`] carries as side information.
 //!

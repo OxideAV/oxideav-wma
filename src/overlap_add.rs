@@ -55,7 +55,7 @@
 //! This module accepts an already-post-windowed `2M`-sample inverse-MLT
 //! output block. It does **not** apply the synthesis window itself; the
 //! window choice (sine, MLBT, NMLBT) is a separate patent-disclosed
-//! decision (§3 of the trace doc) whose typed carrier is **[GAP]** until
+//! decision (§3 of the trace doc) whose typed carrier is **\[GAP\]** until
 //! a future round stages the analysis/synthesis window pair as its own
 //! primitive. By taking the post-windowed block as input the carrier
 //! commits only to the patent's overlap-add semantics, not to a window
@@ -72,7 +72,7 @@
 //! Stages 2 and 3 are not staged in the patents-only trace at the
 //! pseudocode level (the MLT/MDCT formulas are public DSP, but the
 //! patent does not pin the synthesis-window coefficients for WMA v1/v2;
-//! that is **[GAP]**). This module covers exactly stage 4.
+//! that is **\[GAP\]**). This module covers exactly stage 4.
 //!
 //! ## What is NOT in this module
 //!
@@ -87,7 +87,7 @@
 //! * **Block-size switching transitions.** The patent's variable
 //!   `{256, 512, 1024, 2048, 4096}` set (§2) means adjacent blocks may
 //!   have different sizes; the overlap-add at a size transition needs
-//!   "transition windows" whose shape is **[GAP]** at the patent
+//!   "transition windows" whose shape is **\[GAP\]** at the patent
 //!   level. This module enforces a single [`BlockSize`] per instance
 //!   and exposes [`OverlapAdd::tail_len`] so a future transition-aware
 //!   wrapper can replay the boundary explicitly.

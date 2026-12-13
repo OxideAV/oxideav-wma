@@ -30,7 +30,7 @@
 //!
 //! The patents disclose the *set* and the *rationale*; they do not
 //! disclose the bitstream syntax that signals which of the five sizes
-//! is in use for a given block. That signalling is **[GAP]** in the
+//! is in use for a given block. That signalling is **\[GAP\]** in the
 //! trace doc and is therefore not implemented here — this module is a
 //! typed primitive only.
 //!

@@ -70,7 +70,7 @@
 //!   input.
 //! * **The bitstream carriage of the step** — exactly how the step is
 //!   quantized, log-coded, and packed into the per-block side
-//!   information is **[GAP]** in the patents-only trace
+//!   information is **\[GAP\]** in the patents-only trace
 //!   (`wma-bitstream-from-patents.md` §4 names the *fact* of the
 //!   carriage, not the field layout).
 //! * **Forward (encoder) quantization.** The patent describes

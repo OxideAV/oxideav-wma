@@ -213,7 +213,7 @@ pub const NOISE_UNIT: f64 = 1.0 / (1u64 << 29) as f64;
 /// measuring the reference decoder's output spectrum in the flagged
 /// bands: white noise at a per-coefficient RMS of
 /// `10^((G − 64)/20) · w_band · |ABS_SCALE|` — the F4 gain `G` plays
-/// exactly the total gain's role ([`total_gain_multiplier`]) on a
+/// exactly the total gain's role (`total_gain_multiplier`) on a
 /// unit-RMS generator (1 dB per gain step: 0.0001 → 0.0003 → 0.001 →
 /// 0.003 → 0.03 across G = 10 / 20 / 30 / 40 / 60), the band weight
 /// follows the band's exponent at the ladder's 1.25 dB/step, and the

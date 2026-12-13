@@ -7,7 +7,7 @@
 //! load-bearing citations:
 //!
 //! > The frequency transform is a **Modulated Lapped Transform (MLT)**
-//! > — "a time-varying Modulated Lapped Transform [MLT]" that "operates
+//! > — "a time-varying Modulated Lapped Transform \[MLT\]" that "operates
 //! > like a DCT modulated by the **sine window function(s)**."
 //! >   — [PATENT US7,383,180 — frequency transformer 530, FIG.5]
 //!
@@ -49,7 +49,7 @@
 //! For the plain (orthogonal) MLT, the modulating window named by
 //! US7,383,180 is the sine window. Its sample values follow from the
 //! general public DSP definition of the MLT/MDCT sine window over a
-//! `2M`-length frame — the trace doc's **[DSP]** framing tier, used
+//! `2M`-length frame — the trace doc's **\[DSP\]** framing tier, used
 //! here exactly as the trace uses it (to realise the patent-named
 //! shape, not as a WMA-specific fact):
 //!
@@ -76,20 +76,20 @@
 //! * **MLBT / NMLBT window coefficients.** The trace doc cites
 //!   US6,240,380 Eqns.1–2 as *defining* the biorthogonal window
 //!   parameters but does not reproduce the equations, so the
-//!   parametric forms are **[GAP]** here. [`WindowShape::Mlbt`] and
+//!   parametric forms are **\[GAP\]** here. [`WindowShape::Mlbt`] and
 //!   [`WindowShape::Nmlbt`] name the alternatives
 //!   ([`WindowShape::is_realizable`] reports them unrealizable); no
 //!   coefficient values are fabricated.
 //! * **Which shape shipping WMA v1/v2 uses.** The patents name the
 //!   sine window for the MLT and the MLBT/NMLBT generalization
 //!   side-by-side; the trace does not pin the v1/v2 choice — that
-//!   remains **[GAP]**.
+//!   remains **\[GAP\]**.
 //! * **The MLT / inverse MLT itself.** §3 names the transform (basis =
 //!   windowed DCT-IV) but this module covers only the windowing
 //!   primitive; the transform is a future round's primitive.
 //! * **Block-size-transition windows.** Adjacent blocks of different
 //!   patent-disclosed sizes (§2) need asymmetric transition windows
-//!   whose shape is **[GAP]** at the patent level. A [`Window`] is one
+//!   whose shape is **\[GAP\]** at the patent level. A [`Window`] is one
 //!   uniform [`BlockSize`] per instance.
 
 use crate::block::BlockSize;
@@ -102,7 +102,7 @@ use crate::block::BlockSize;
 /// * [`WindowShape::Mlbt`] / [`WindowShape::Nmlbt`] — the biorthogonal
 ///   generalization where analysis and synthesis windows may differ to
 ///   raise stopband attenuation (US6,240,380 Eqns.1–2; NMLBT element
-///   510, FIG.5). Their parametric forms are **[GAP]** (the trace does
+///   510, FIG.5). Their parametric forms are **\[GAP\]** (the trace does
 ///   not reproduce the equations), so they are named but not
 ///   realizable.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash)]
@@ -110,10 +110,10 @@ pub enum WindowShape {
     /// The sine window of the orthogonal MLT (US7,383,180).
     Sine,
     /// The Modulated Lapped Biorthogonal Transform window
-    /// (US6,240,380). Parameters **[GAP]** — named, not realizable.
+    /// (US6,240,380). Parameters **\[GAP\]** — named, not realizable.
     Mlbt,
     /// The Nonuniform Modulated Lapped Biorthogonal Transform window
-    /// (US6,240,380 element 510, FIG.5). Parameters **[GAP]** — named,
+    /// (US6,240,380 element 510, FIG.5). Parameters **\[GAP\]** — named,
     /// not realizable.
     Nmlbt,
 }

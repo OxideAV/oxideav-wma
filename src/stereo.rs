@@ -37,7 +37,7 @@
 //! The **decision** to switch a given block between "code channels
 //! independently" and "code channels as sum/difference" is a separate
 //! open-loop encoder-side decision based on inter-channel energy
-//! separation per §5 of the trace; that decision is **[GAP]** at the
+//! separation per §5 of the trace; that decision is **\[GAP\]** at the
 //! bit-stream level (the patents disclose the decision *exists* but
 //! the v1/v2 flag layout is not stated) and is therefore not
 //! implemented in this module.

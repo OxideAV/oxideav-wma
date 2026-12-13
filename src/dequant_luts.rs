@@ -2,7 +2,7 @@
 //! binary32 bit patterns) from the staged extraction under
 //! `docs/audio/wma/tables/`:
 //!
-//! * [`ENVELOPE_WEIGHT_STORED_NEG`] / [`ENVELOPE_WEIGHT_STORED_POS`] —
+//! * [`ENVELOPE_WEIGHT_STORED_NEG`](crate::dequant_luts::ENVELOPE_WEIGHT_STORED_NEG) / [`ENVELOPE_WEIGHT_STORED_POS`](crate::dequant_luts::ENVELOPE_WEIGHT_STORED_POS) —
 //!   `wma-envelope-weight-lut.csv` (`.rdata 0x22a34`, 72 × `f32` for
 //!   the exponent delta `e = 0 .. −71`, and `0x22b50`, 51 × `f32` for
 //!   `e = 0 .. 50`): the **mantissa part** of the band weight
@@ -11,7 +11,7 @@
 //!   the positive side). The negative table is read one slot past
 //!   its end for the clamp value `e = −72`, where it lands on the
 //!   positive table's entry 1 (the documented quirk, carried).
-//! * [`TOTAL_GAIN_MANTISSA`] / [`TOTAL_GAIN_EXP_PART_LOG2`] —
+//! * [`TOTAL_GAIN_MANTISSA`](crate::dequant_luts::TOTAL_GAIN_MANTISSA) / [`TOTAL_GAIN_EXP_PART_LOG2`](crate::dequant_luts::TOTAL_GAIN_EXP_PART_LOG2) —
 //!   `wma-total-gain-lut.csv` (`.rdata 0x22bd4`, 146 × `f32` mantissa
 //!   by gain index, and `0x22e1c`, 19 × `f32` holding `2^(4 + (g >> 3))`,
 //!   carried as the exponent): `F(g) = mantissa[g] · 2^(4 + (g >> 3))`

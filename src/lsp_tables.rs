@@ -2,16 +2,16 @@
 //! binary32 bit patterns, so no decimal re-rounding can intervene) from
 //! the staged extraction under `docs/audio/wma/tables/`:
 //!
-//! * [`LSP_CODEBOOK_BITS`] — `wma-lsp-codebook.csv` (`.rdata 0x1a614`,
+//! * [`LSP_CODEBOOK_BITS`](crate::lsp_tables::LSP_CODEBOOK_BITS) — `wma-lsp-codebook.csv` (`.rdata 0x1a614`,
 //!   10 rows × 16 `f32`; row = LSP index, column = wire index; the
 //!   value `c_i = −2cos ω_i` is the middle coefficient of
 //!   `(1 + c_i z⁻¹ + z⁻²)`; rows 0, 8, 9 reach entries 0–7 only, the
 //!   rest of those rows is zero padding).
-//! * [`LSP_TWIDDLES_8_4_BITS`] — `wma-lsp-dft-twiddles-8-4.csv`
+//! * [`LSP_TWIDDLES_8_4_BITS`](crate::lsp_tables::LSP_TWIDDLES_8_4_BITS) — `wma-lsp-dft-twiddles-8-4.csv`
 //!   (`.rdata 0x1a894`, 128 × 4): entry `k` = `(cos+sin)(8θ)`,
 //!   `(cos+sin)(4θ)`, `−(cos−sin)(8θ)`, `−(cos−sin)(4θ)`, `θ = kπ/2048`;
 //!   entry 0 unused. Stage-1 twiddles of the `|A(ω)|²` evaluator.
-//! * [`LSP_TWIDDLES_3_2_1_BITS`] — `wma-lsp-dft-twiddles-3-2-1.csv`
+//! * [`LSP_TWIDDLES_3_2_1_BITS`](crate::lsp_tables::LSP_TWIDDLES_3_2_1_BITS) — `wma-lsp-dft-twiddles-3-2-1.csv`
 //!   (`.rdata 0x1b0a4`, 512 × 6): entry `k` = `(cos−sin, cos+sin)` of
 //!   `3θ, 2θ, θ`; entry 0 unused. Stage-2 (radix-4 recombination)
 //!   twiddles of the same evaluator.

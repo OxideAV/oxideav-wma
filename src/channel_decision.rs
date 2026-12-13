@@ -11,7 +11,7 @@
 //! > The decision to code channels independently vs. jointly is an
 //! > **open-loop decision** based on inter-channel energy separation and
 //! > the disparity of excitation patterns.
-//! >   — [PATENT US7,502,743]   [DSP]
+//! >   — \[PATENT US7,502,743\]   \[DSP\]
 //!
 //! "Open-loop" means the choice is made from an analysis of the input
 //! signal — *before* the rate/distortion quantization loop runs — rather

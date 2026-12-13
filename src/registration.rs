@@ -1,23 +1,23 @@
 //! [`oxideav_core`] registration and the direct decoder factory —
 //! the crate's dual API surface: [`register`] installs the codec into
-//! a [`RuntimeContext`], and [`make_decoder`] builds a boxed
-//! [`Decoder`] directly from [`CodecParameters`].
+//! a [`RuntimeContext`](oxideav_core::RuntimeContext), and [`make_decoder`] builds a boxed
+//! [`Decoder`](oxideav_core::Decoder) directly from [`CodecParameters`](oxideav_core::CodecParameters).
 //!
 //! ## Stream contract
 //!
-//! One [`Packet`] = one codec packet of exactly `block_align` bytes —
+//! One [`Packet`](oxideav_core::Packet) = one codec packet of exactly `block_align` bytes —
 //! the payload unit the container carries for WMA (each reassembled
 //! media object is exactly `nBlockAlign` bytes; the staged §1
 //! measurement holds this on all 787 vendor packets). `block_align`
-//! itself is not in [`CodecParameters`], so the decoder locks it from
+//! itself is not in [`CodecParameters`](oxideav_core::CodecParameters), so the decoder locks it from
 //! the first packet's length.
 //!
 //! Because the §1 bit reservoir lets a frame's tail ride into the
 //! next packet, the decoder holds each packet until its successor
 //! arrives: output for packet `k` appears after `send_packet` of
-//! packet `k + 1` (or at [`Decoder::flush`]). Output frames are
+//! packet `k + 1` (or at [`Decoder::flush`](oxideav_core::Decoder::flush)). Output frames are
 //! interleaved [`oxideav_core::SampleFormat::F32`] in the reference ±1.0
-//! convention (`vendor_decode::ABS_SCALE`), one [`AudioFrame`] per
+//! convention (`vendor_decode::ABS_SCALE`), one [`AudioFrame`](oxideav_core::AudioFrame) per
 //! bitstream frame of `frame_length` samples per channel, plus the
 //! synthesiser's final half-frame at flush.
 //!
