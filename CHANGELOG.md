@@ -6,6 +6,12 @@ versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.0.7](https://github.com/OxideAV/oxideav-wma/compare/v0.0.6...v0.0.7) - 2026-12-27
+
+### Other
+
+- Require oxideav-core 0.3
+
 ## [0.0.6](https://github.com/OxideAV/oxideav-wma/compare/v0.0.5...v0.0.6) - 2026-12-13
 
 ### Other
