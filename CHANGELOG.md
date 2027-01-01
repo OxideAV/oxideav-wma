@@ -6,6 +6,12 @@ versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.0.8](https://github.com/OxideAV/oxideav-wma/compare/v0.0.7...v0.0.8) - 2027-01-01
+
+### Other
+
+- simplify intra-doc links for warning-free rustdoc builds
+
 ## [0.0.7](https://github.com/OxideAV/oxideav-wma/compare/v0.0.6...v0.0.7) - 2026-12-27
 
 ### Other
